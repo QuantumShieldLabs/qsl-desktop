@@ -137,6 +137,8 @@ jobs:
       # accept every future unmaintained or unsound crate silently.
       - name: cargo audit
         run: cargo audit --deny warnings
+      - name: Verify the lockfile-only chrono exception
+        run: python3 scripts/ci/check_chrono_exception.py
 
   # NA-0701 / D636-as-amended (spine D-1341, desktop D-0026). THE GUI INPUT
   # DRIVER: WebDriver clicks, keystrokes, and verbatim reads over the RUNNING

@@ -16,6 +16,14 @@
 
 [advisories]
 ignore = [
+    # 2026-11-28, Desktop PR #71. Cargo locks chrono 0.4.45 through
+    # serde_with 3.21.0's optional adapter. The desktop workspace enables
+    # no chrono dependency on any target, including its build and test graph.
+    # The required advisories job verifies that condition and both versions.
+    # Remove this exception when the lock entry disappears. Reassess it
+    # before either package changes or an active dependency uses chrono.
+    "RUSTSEC-2026-0543",
+
     # ---------------------------------------------------------------------
     # ⚠ NOT "unmaintained" — an UNSOUNDNESS advisory, waived deliberately and
     # separately so it is visible rather than buried in the list below.
