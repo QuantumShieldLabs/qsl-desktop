@@ -6,6 +6,8 @@ live in this path's git history and in the operator-side archive. If you are
 asking "which mockup is current?", the answer is: whatever this directory
 contains, as indexed below.
 
+For the public-facing v6 interface study, see the [conversation and network previews](https://quantumshieldlabs.org/preview/). To check what the current public application implements, use the [desktop capability table](../../README.md#current-capabilities).
+
 ## The authority rule
 
 - **Layout and structure authority ONLY.** A mockup fixes what a screen
