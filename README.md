@@ -17,7 +17,7 @@ QSL aims to minimize what an adversary can learn about a conversation. In the pl
 
 **What would the check mark tell you?** In the intended design a storage confirmation means the network accepted an encrypted message. A later authenticated receipt tells the sender that the recipient's device processed it. A person may open the conversation later. [Read the delivery-receipt note](https://quantumshieldlabs.org/technology/delivery-receipts/).
 
-[Explore the synthetic interface preview](https://quantumshieldlabs.org/preview/) · [See the current development status](https://quantumshieldlabs.org/progress/) · [Give feedback on a delivery mark](https://github.com/QuantumShieldLabs/qsl-desktop/discussions)
+[Review all 92 screens on GitHub](docs/interface-study/v6/README.md) · [Explore the synthetic interface preview](https://quantumshieldlabs.org/preview/) · [See the current development status](https://quantumshieldlabs.org/progress/) · [Give feedback on a delivery mark](https://github.com/QuantumShieldLabs/qsl-desktop/discussions)
 
 ## Current capabilities
 
