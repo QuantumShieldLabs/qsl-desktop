@@ -2,7 +2,7 @@
 
 **The desktop prototype for QSL's post-quantum messaging research.**
 
-A Tauri application with a Rust client core linked in-process. The [dependency manifest](src-tauri/Cargo.toml) pins the [core revision used by this prototype](https://github.com/QuantumShieldLabs/qsl-protocol/tree/08c0e327d21cabb100c1c43cfcd1bb1619fee149). The current public prototype explores local vaults, identity, relay configuration, invitations and contacts.
+A Tauri application with a Rust client core linked in-process. The [dependency manifest](src-tauri/Cargo.toml) pins the [core revision used by this prototype](https://github.com/QuantumShieldLabs/qsl-protocol/tree/f472a072344fc59597fd9ff75d74277c2a367600). The current public prototype explores local vaults, identity, relay configuration, invitations and contacts.
 
 > [!WARNING]
 > Pre-release, not independently audited and not production-ready. The current public application does not provide message sending or receiving. Do not use it for safety-critical communications.
