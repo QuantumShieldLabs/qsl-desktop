@@ -1,6 +1,6 @@
 //! NA-0779 (spine `D-1422`; desktop `D-0048`) -- THE DEBUG LOG's DESKTOP HALF.
 //!
-//! The engine half (qsl-protocol `#1819`, pinned here at `4e03092f`) offers every marker to an
+//! The engine interface introduced in qsl-protocol `#1819` offers every marker to an
 //! optional sink as a TYPED `qsc::output::event::Event` built through an allowlist: a key outside
 //! the allowlist is dropped without its value being read. This module HOSTS that sink:
 //!
@@ -51,9 +51,8 @@ pub const FORMAT: &str = "qsl-debug-log/1";
 /// The digest construction, printed in every header so the receiver can recompute it:
 /// `head -n -1 <file> | sha256sum`.
 pub const DIGEST_CONSTRUCTION: &str = "sha256-of-all-bytes-before-the-footer-line";
-/// The qsc pin this build carries (`RULING_NA0779_003` R4 (3): `#1819`'s MERGE COMMIT, no later
-/// bump). A test asserts it equals `src-tauri/Cargo.toml`'s `rev`.
-pub const QSC_PIN: &str = "08c0e327d21cabb100c1c43cfcd1bb1619fee149";
+/// The qsc revision linked into this build, as pinned in `src-tauri/Cargo.toml`.
+pub const QSC_PIN: &str = "f472a072344fc59597fd9ff75d74277c2a367600";
 /// The literal an unlisted reason or command name becomes. Never a copy of the input.
 pub const UNLISTED: &str = "?";
 
