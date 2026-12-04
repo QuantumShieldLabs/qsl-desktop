@@ -16,7 +16,7 @@ The November 11, 2026 study uses synthetic data. Messaging, identity verificatio
 
 ## Giving feedback
 
-Open a flow and select a screen. **Discuss this screen** takes you to the existing conversation for that topic. Include the ID and what you expected. For example, “On SET-08, would restoring my identity also bring back my conversations?”
+Open a flow and select a screen. **Discuss this screen** opens the matching screenshot in its GitHub discussion. Include the ID and what you expected. For example, “On SET-08, would restoring my identity also bring back my conversations?”
 
 **Report an issue** opens a draft Desktop issue with the screen ID and title already filled in. Use it for a specific problem someone can check. If you also saw it in the running prototype, include the revision, operating system and steps using synthetic data.
 
