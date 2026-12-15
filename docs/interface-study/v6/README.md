@@ -1,6 +1,6 @@
 # Desktop interface study v6
 
-Browse the 92 proposed QuantumShield Chat desktop screens. Every screen has the same ID on GitHub and the website. Use that ID when asking a question, suggesting a change or reporting a problem.
+> **Archived v6 design · November 11, 2026.** Use the [approved v7 gallery](../v7/README.md) for current examples and feedback. These screenshots preserve the earlier design.
 
 The November 11, 2026 study uses synthetic data. Messaging, identity verification and the Katzenpost/Pigeonhole connection shown in these screens are simulated. [Public prototype capabilities](../../../README.md#current-capabilities) · [Website gallery](https://quantumshieldlabs.org/preview/)
 
@@ -14,10 +14,6 @@ The November 11, 2026 study uses synthetic data. Messaging, identity verificatio
 | [Identity, devices and settings](settings.md) | CFG-01 – CFG-14 | 14 |
 | [Desktop menus and windows](window.md) | WIN-01 – WIN-12 | 12 |
 
-## Giving feedback
+## Comparing the designs
 
-Open a flow and select a screen. **Discuss this screen** opens the matching screenshot in its GitHub discussion. Include the ID and what you expected. For example, “On SET-08, would restoring my identity also bring back my conversations?”
-
-**Report an issue** opens a draft Desktop issue with the screen ID and title already filled in. Use it for a specific problem someone can check. If you also saw it in the running prototype, include the revision, operating system and steps using synthetic data.
-
-Follow the [Desktop security policy](../../../SECURITY.md) for sensitive findings.
+In v7, SET-02 covers vault creation and SET-06 opens Recovery. SET-01, SET-03, SET-04 and SET-05 are retired. The v6 screen links on these pages stay within this archive. [Current screen discussions](../v7/README.md)

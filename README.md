@@ -9,15 +9,17 @@ A Tauri application with a Rust client core linked in-process. The [dependency m
 
 ## The experience we’re working toward
 
-[![QuantumShield Chat v6 mockup with synthetic contacts and conversation.](docs/images/qsl-chat-preview-v6.jpg)](https://quantumshieldlabs.org/preview/)
+[![QuantumShield Chat v7 with a sample conversation and simulated delivery marks.](https://quantumshieldlabs.org/images/desktop-v7/msg-01-conversation.webp)](https://quantumshieldlabs.org/preview/msg-01/)
 
-*Interface preview v6. Sample data only: encryption, identity verification, messaging and the KP connection are simulated. The image shows a proposed experience, not features available in this public prototype.*
+*Approved v7 design preview. The sample conversation, identity checks and network state are simulated. The layout, controls and steps will change as the app develops.*
+
+In the [setup preview](https://quantumshieldlabs.org/preview/set-02/), confirm a generated five-word passphrase to open empty Chats offline in the same window. Identity and Recovery are separate Settings pages. The design requires a verified identity backup before the first invitation or message. The demo omits that prompt.
 
 QSL aims to minimize what an adversary can learn about a conversation. In the planned **Katzenpost/Pigeonhole (KP)** transport, the Katzenpost mixnet would carry traffic and Pigeonhole would store encrypted messages for recipients to retrieve. The integrated two-client exchange and its privacy evaluation remain ahead.
 
 **What would the check mark tell you?** In the intended design a storage confirmation means the network accepted an encrypted message. A later authenticated receipt tells the sender that the recipient's device processed it. A person may open the conversation later. [Read the delivery-receipt note](https://quantumshieldlabs.org/technology/delivery-receipts/).
 
-[Review all 92 screens on GitHub](docs/interface-study/v6/README.md) · [Explore the synthetic interface preview](https://quantumshieldlabs.org/preview/) · [See the current development status](https://quantumshieldlabs.org/progress/) · [Give feedback on a delivery mark](https://github.com/QuantumShieldLabs/qsl-desktop/discussions)
+[Review all 93 v7 screens on GitHub](docs/interface-study/v7/README.md) · [Explore the synthetic interface preview](https://quantumshieldlabs.org/preview/) · [See the current development status](https://quantumshieldlabs.org/progress/) · [Give feedback on a delivery mark](https://github.com/orgs/QuantumShieldLabs/discussions/60#user-content-msg-02)
 
 ## Current capabilities
 
