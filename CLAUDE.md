@@ -13,16 +13,19 @@ docs/ops/DIRECTOR_OPERATIONS.md). Every rule addressed to "Codex" binds you.
 Hard boundaries for this repo:
 - qsl-desktop is the DESKTOP CLIENT (GUI) satellite. v1 is Linux-only
   (roadmap decision D-A / locked decision L9).
-- qsc will be consumed as a REV-PINNED git dependency once the GUI skeleton
-  lane introduces it; pin advances are deliberate spine-governed bump lanes.
-  No qsc dependency exists at bootstrap.
+- The public Linux prototype links the `qsc` client in process. The
+  [Desktop manifest](src-tauri/Cargo.toml) pins the Git revision and
+  [Cargo.lock](Cargo.lock) records the resolved dependency. A pin change
+  requires separate, explicit authorization.
 - Fail-closed everywhere; no best-effort parsing.
 - No dependency/lockfile/workflow mutation unless the active qsl-protocol
   NA lane explicitly authorizes it.
 - Merge commits only; no squash/rebase/force-push/amend after PR creation.
 - Publish class summaries only; raw private values remain proof-root-only.
-- No public/production/security-completion claims; the README's
-  nothing-runnable-yet posture holds until a spine lane changes it.
+- Follow the [current capabilities](README.md#current-capabilities). The
+  public prototype cannot send or receive messages. The [v7 study](docs/interface-study/v7/README.md)
+  simulates conversations and network state. Do not infer release readiness,
+  independent security review or live connectivity from a preview.
 
 Precedence: this file is a pointer only; the governance spine wins on any
 conflict.
