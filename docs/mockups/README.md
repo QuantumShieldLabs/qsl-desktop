@@ -1,12 +1,10 @@
 # Design mockups — index
 
-Every file in this directory is **current ratified design as of NA-0703
-(desktop D-0028)**. Superseded drafts are deliberately NOT kept here — they
-live in this path's git history and in the operator-side archive. If you are
-asking "which mockup is current?", the answer is: whatever this directory
-contains, as indexed below.
+For feedback on the **approved v7 interface study**, [browse all 93 screens](../interface-study/v7/README.md) or [open the website gallery](https://quantumshieldlabs.org/preview/). The study uses simulated data. The interface will change as development and integration continue.
 
-For the public-facing v6 interface study, [browse all 92 screens and give feedback](../interface-study/v6/README.md) or [open the website gallery](https://quantumshieldlabs.org/preview/). To check what the current public application implements, use the [desktop capability table](../../README.md#current-capabilities).
+For what the public prototype can do today, see the [Desktop capability table](../../README.md#current-capabilities).
+
+This directory preserves the implementation references approved for NA-0703 (Desktop D-0028). The layout rules below apply to those references. The [archived v6 study](../interface-study/v6/README.md) remains available for comparison.
 
 ## The authority rule
 
