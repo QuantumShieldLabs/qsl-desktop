@@ -132,13 +132,17 @@ jobs:
           test "$(rustc --version | awk '{print $2}')" = "${{ steps.pin.outputs.channel }}"
       - name: install cargo-audit (locked, pinned)
         run: cargo install --locked cargo-audit --version 0.22.0
-      # --deny warnings, with every waived advisory named individually in
+      # --deny warnings, with no advisory exceptions in
       # .cargo/audit.toml. No blanket waivers: dropping --deny warnings would
       # accept every future unmaintained or unsound crate silently.
       - name: cargo audit
         run: cargo audit --deny warnings
-      - name: Verify the lockfile-only chrono exception
+      - name: Require Chrono to remain absent
         run: python3 scripts/ci/check_chrono_exception.py
+      - name: Check reviewed Desktop dependency scope
+        run: |
+          python3 -IB scripts/ci/check_audit_scope.py
+          python3 -IB scripts/ci/test_audit_scope.py
 
   # NA-0701 / D636-as-amended (spine D-1341, desktop D-0026). THE GUI INPUT
   # DRIVER: WebDriver clicks, keystrokes, and verbatim reads over the RUNNING
