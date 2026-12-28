@@ -1,31 +1,15 @@
-"""Bound the Desktop chrono advisory exception to its reviewed inactive edge."""
-
+"""Reject a return of Chrono after the lockfile exception was retired."""
 import subprocess
 import tomllib
 from pathlib import Path
 
 
 def check_exception(packages, tree):
-    chrono = [p for p in packages if p["name"] == "chrono"]
-    if not chrono:
-        raise SystemExit("chrono left the lockfile; retire RUSTSEC-2026-0543 and its guard")
-    registry = "registry+https://github.com/rust-lang/crates.io-index"
-    if [(p["version"], p.get("source")) for p in chrono] != [("0.4.45", registry)]:
-        raise SystemExit("the locked chrono package changed; review RUSTSEC-2026-0543")
-
-    parents = [
-        (p["name"], p["version"], p.get("source"))
-        for p in packages
-        if any(dep.split()[0] == "chrono" for dep in p.get("dependencies", []))
-    ]
-    if parents != [("serde_with", "3.21.0", registry)]:
-        raise SystemExit("the locked dependency on chrono changed; review RUSTSEC-2026-0543")
-
+    if any(p["name"] == "chrono" for p in packages):
+        raise SystemExit("chrono returned to the lockfile")
     active = {line.split()[0] for line in tree.splitlines() if line.strip()}
-    if not {"qsl-desktop-app", "serde_with"} <= active:
-        raise SystemExit("the resolved tree is missing the workspace or the expected parent")
-    if "chrono" in active:
-        raise SystemExit("chrono is active; the lockfile-only exception no longer applies")
+    if "qsl-desktop-app" not in active or "chrono" in active:
+        raise SystemExit("missing workspace root or active chrono dependency")
 
 
 if __name__ == "__main__":
@@ -38,4 +22,4 @@ if __name__ == "__main__":
         cwd=root, check=True, stdout=subprocess.PIPE, text=True,
     ).stdout
     check_exception(packages, tree)
-    print("Verified chrono is locked only through serde_with and absent from the active tree.")
+    print("Verified chrono is absent from the lock and active tree.")
